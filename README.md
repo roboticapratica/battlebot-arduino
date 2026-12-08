@@ -1,3 +1,4 @@
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
 ![GitHub License](https://img.shields.io/github/license/roboticapratica/battlebot-arduino)
 
 # Battlebot-arduino
